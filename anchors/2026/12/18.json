@@ -1,0 +1,1 @@
+{"type":"scopebond:chain-anchors","version":1,"date":"2026-12-18","key":{"alg":"Ed25519","kid":"seg_7c0321c3a46739d0","public_key_spki":"MCowBQYDK2VwAyEAgZlo6iRUFF7Qos0maiIGKVJhJ9x0ZuMHn2ysDH9VBDQ="},"heads":[],"signed":true,"signature":{"alg":"Ed25519","kid":"seg_7c0321c3a46739d0","sig":"3imBku0GcQUuJUDBy8Fv3JJi2/c6S8Tezx64wTpiqX78+hsPeB9qlJpNeL5XZJ4sQ5N8d3WhoDgGDVug58V4AQ=="}}
